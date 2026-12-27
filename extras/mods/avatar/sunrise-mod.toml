@@ -1,0 +1,7 @@
+id = "avatar"
+name = "Avatar"
+version = "0.1.0"
+description = "Draws your player as your Roblox avatar."
+side = "client"
+builtin = true
+default_enabled = true

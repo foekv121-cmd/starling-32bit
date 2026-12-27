@@ -1,0 +1,1 @@
+{"loader":"neoforge:obj","model":"avatar:models/obj/player.obj","mtl_override":"avatar:models/obj/player.mtl","flip_v":true,"textures":{"t0":"avatar:block/t0","t1":"avatar:block/t1","particle":"avatar:block/t0"}}

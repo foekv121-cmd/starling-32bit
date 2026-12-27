@@ -1,0 +1,4 @@
+newmtl t0
+map_Kd #t0
+newmtl t1
+map_Kd #t1
